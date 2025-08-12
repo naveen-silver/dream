@@ -1,0 +1,103 @@
+body {
+    background-image: url(/CSS/Wallpaper/backgroung2.webp);
+    background-size: cover;
+}
+
+h1 {
+    color: mintcream;
+    text-align: center;
+    font-family: "Caprasimo", serif;
+    font-size: 3em;
+}
+#wel {
+    text-decoration: underline;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 100px;
+}
+p{
+    color: whitesmoke;
+    font-family: "Caprasimo", serif;
+    font-size: 100px;
+}
+.first{
+    width: 1500px;
+    height: 1500px;
+    border-radius: 250px 250px 250px 250px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/ride.jpg);
+    background-size: cover;
+    margin: 10px;
+}
+.second{
+    width: 1500px;
+    height: 1500px;
+    border-radius: 250px 250px 250px 250px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/himalayan.webp);
+    background-size: stretch;
+    margin: 20px 20px 20px 20px;
+}
+.third{
+    width: 1500px;
+    height: 1500px;
+    border-radius: 250px 250px 250px 250px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/thar.webp);
+    background-size: cover;
+    margin: 10px;
+}
+.four{
+    width: 1500px;
+    height: 1500px;
+    border-radius: 250px 250px 250px 250px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/punjab\ food.jpg);
+    background-size: cover;
+    margin: 10px;
+}
+.five{
+    width: 1500px;
+    height: 1500px;
+    border-radius: 250px 250px 250px 250px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/food.jpg);
+    background-size: cover;
+    margin: 10px;
+}
+.six{
+    width: 1500px;
+    height: 1500px;
+    border-radius: 250px 250px 250px 250px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/tamil.jpg);
+    background-size: cover;
+    margin: 10px;
+}
+.Seven{
+    width: 1500px;
+    height: 1500px;
+    border-radius: 250px 250px 250px 250px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/ladak.webp);
+    background-size: cover;
+    margin: 10px;
+}
+.Eigth{
+    width: 1500px;
+    height: 1500px;
+    border-radius: 250px 250px 250px 250px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/contessa.jpg);
+    background-size: cover;
+    margin: 10px;
+}
+.Nine{
+    width: 1500px;
+    height: 1500px;
+    border-radius: 250px 250px 250px 250px;
+    border: 4px solid #d6d642;
+    background-image: url(/CSS/Wallpaper/contessa.jpg);
+    background-size: cover;
+    margin: 10px;
+}
